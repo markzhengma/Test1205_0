@@ -39,12 +39,7 @@ public class ProgressManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        // ray = Camera.main.ScreenPointToRay(Input.mousePosition);
-		// if(Physics.Raycast(ray, out hit))
-		// {
-		// 	if(Input.GetMouseButtonDown(0))
-		// 		print(hit.collider.name);
-		// }
+        
     }
 
     public void UpdateProgress()
@@ -93,9 +88,9 @@ public class ProgressManager : MonoBehaviour
         TargetList[currentTargetIndex].GetComponent<TargetController>().ActivateTarget();
     }
 
-    public void DeacctivateCurrentTarget()
+    public void DeacctivateCurrentTarget(bool isProgressUpdated)
     {
-        TargetList[currentTargetIndex].GetComponent<TargetController>().DeactivateTarget();
+        TargetList[currentTargetIndex].GetComponent<TargetController>().DeactivateTarget(isProgressUpdated);
         DetailPop.SetActive(false);
     }
 }

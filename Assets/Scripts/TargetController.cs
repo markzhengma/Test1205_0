@@ -37,9 +37,9 @@ public class TargetController : MonoBehaviour
     {
         gameObject.GetComponent<Animator>().SetTrigger("activate");
     }
-    public void DeactivateTarget()
+    public void DeactivateTarget(bool isProgressUpdated)
     {
-        TargetScene.GetComponent<SceneController>().DeactivateScene();
+        TargetScene.GetComponent<SceneController>().DeactivateScene(isProgressUpdated);
         gameObject.GetComponent<Animator>().SetTrigger("deactivate");
     }
 
